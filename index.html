@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kaushik Ramachandruni — Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20stop-color%3D%27%2338bdf8%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23a78bfa%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27url%28%23g%29%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2730%27%20font-weight%3D%27700%27%20fill%3D%27%230a0a0f%27%3EKR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -204,6 +205,15 @@
 
   .section-head{margin-bottom:48px;}
   .section-head h2{font-size:clamp(26px,3.5vw,34px);}
+
+  /* glow refresh */
+  body{background:radial-gradient(700px at 10% 0%,rgba(56,189,248,.14),transparent),radial-gradient(800px at 95% 30%,rgba(167,139,250,.14),transparent),var(--bg);}
+  .hero h1 em{background:linear-gradient(90deg,#38bdf8,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .btn-primary{background:linear-gradient(90deg,#38bdf8,#a78bfa);box-shadow:0 8px 30px -8px rgba(139,92,246,.7);}
+  .terminal{box-shadow:0 30px 70px -20px rgba(139,92,246,.45);}
+  .card{transition:transform .25s,border-color .25s,box-shadow .25s;}
+  .card:hover{transform:translateY(-6px);border-color:#a78bfa;box-shadow:0 18px 45px -18px rgba(139,92,246,.6);}
+  @media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none;}}
 </style>
 </head>
 <body>
@@ -343,7 +353,14 @@
           <div class="card-top"><h3>GharValue</h3><span class="ext">↗</span></div>
           <p>A property enhancement recommendation platform with a landing page, auth flow, and a dashboard that shows estimated property value, potential gains, saved ideas, and progress tracking.</p>
           <div class="chip-row"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">SQL</span><span class="chip">Node.js</span></div>
-          <div class="card-links"><a href="https://github.com/diabloval" target="_blank" rel="noopener">Source</a></div>
+          <div class="card-links"><a href="https://github.com/vishal-reddyk/GharValue" target="_blank" rel="noopener">Source</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><h3>KL ERP Guide</h3><span class="ext">↗</span></div>
+          <p>A Chrome extension with a chat assistant: ask a question about the university ERP and it highlights the right menu on the page.</p>
+          <div class="chip-row"><span class="chip">JavaScript</span><span class="chip">Chrome Extension</span><span class="chip">Manifest V3</span></div>
+          <div class="card-links"><a href="https://github.com/diabloval/erp-extension" target="_blank" rel="noopener">Source</a></div>
         </div>
 
         <div class="card">
